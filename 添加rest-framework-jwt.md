@@ -73,3 +73,7 @@ urlpatterns = [
     url(r'^api-token-auth/', obtain_jwt_token),
 ]
 ```
+
+# 5. 参考
+
+[https://getblimp.github.io/django-rest-framework-jwt/](https://getblimp.github.io/django-rest-framework-jwt/)
